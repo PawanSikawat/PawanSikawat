@@ -2,9 +2,9 @@
 
 My name is **Pawan Sikawat**, and I’m from India 🇮🇳.
 
-I created and maintain **Faucet Stream**, and I built **Hangar**.
+I created and maintain **Faucet Stream** 🚰, and I built **Hangar** ✈️.
 
-I’m a software engineer at **Astronomer**, where I contribute to **Apache Airflow**. [My Airflow contributions]
+I’m a software engineer at **Astronomer**, where I contribute to **Apache Airflow** 🌀. [My Airflow contributions]
 
 ### Projects I build
 

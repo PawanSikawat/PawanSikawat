@@ -1,33 +1,30 @@
-<h1 align="center">Pawan Sikawat</h1>
+# Hi there! 👋
 
-<p align="center">
-  I build <strong>config-driven data platforms</strong> and the infrastructure that keeps them fast, durable, and cheap.
-</p>
+My name is **Pawan Sikawat**, and I’m from India 🇮🇳.
 
-<p align="center">
-  <a href="https://pawansikawat.github.io/"><strong>Portfolio</strong></a> ·
-  <a href="https://pawansikawat.github.io/resume/">Résumé</a> ·
-  <a href="https://pawansikawat.github.io/credentials/">Credentials</a> ·
-  <a href="https://www.linkedin.com/in/pawan-sikawat/">LinkedIn</a>
-</p>
+I created and maintain **Faucet Stream**, and I built **Hangar**.
 
-## Featured projects
+I’m a software engineer at **Astronomer**, where I contribute to **Apache Airflow**. [My Airflow contributions]
 
-<p align="center">
-  <a href="https://faucet-hq.github.io/"><img width="48%" src="./assets/faucet-preview.webp" alt="Explore Faucet Stream’s pipeline lineage console"></a>
-  <a href="https://pawansikawat.github.io/hangar/"><img width="48%" src="./assets/hangar-preview.webp" alt="Explore Hangar’s automation review screen"></a>
-</p>
+### Projects I build
 
-### [Faucet Stream](https://github.com/faucet-hq/faucet-stream)
+| Project | What it does | Links |
+| --- | --- | --- |
+| **[Faucet Stream]** | A Rust CLI and library for moving data between APIs, files, and databases, with replication and data quality checks built in. It reached **1.02M rows/sec** on a reproducible **1M-row CSV-to-JSONL move**. | [Website] · [Docs] · [Benchmark] |
+| **[Hangar]** | Schedule recurring AI work locally on macOS or Linux, and review drafts before they’re sent. | [Hangar website] · [Releases] |
 
-Move data between APIs, files, and databases from a YAML config, with replication and data quality checks built in. Faucet reached **1.02M rows/sec** on a reproducible **1M-row CSV-to-JSONL move**.
+[Portfolio] · [Résumé] · [Credentials] · [LinkedIn] · [Open-source contributions]
 
-[Read the docs](https://faucet-hq.github.io/faucet-stream/) · [See the benchmark](https://faucet-hq.github.io/benchmarks/)
-
-### [Hangar](https://github.com/PawanSikawat/hangar)
-
-Schedule recurring AI work, like a weekly pull request digest, on macOS or Linux. Hangar runs locally and gives you an inbox to review drafts before sending.
-
-[Explore Hangar](https://pawansikawat.github.io/hangar/) · [Download](https://github.com/PawanSikawat/hangar/releases)
-
-[Browse my merged open-source pull requests](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3APawanSikawat&type=pullrequests)
+[Faucet Stream]: https://github.com/faucet-hq/faucet-stream
+[Website]: https://faucet-hq.github.io/
+[Docs]: https://faucet-hq.github.io/faucet-stream/
+[Benchmark]: https://faucet-hq.github.io/benchmarks/
+[Hangar]: https://github.com/PawanSikawat/hangar
+[Hangar website]: https://pawansikawat.github.io/hangar/
+[Releases]: https://github.com/PawanSikawat/hangar/releases
+[My Airflow contributions]: https://github.com/apache/airflow/pulls?q=is%3Apr+is%3Amerged+author%3APawanSikawat
+[Portfolio]: https://pawansikawat.github.io/
+[Résumé]: https://pawansikawat.github.io/resume/
+[Credentials]: https://pawansikawat.github.io/credentials/
+[LinkedIn]: https://www.linkedin.com/in/pawan-sikawat/
+[Open-source contributions]: https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3APawanSikawat&type=pullrequests

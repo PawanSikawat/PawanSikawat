@@ -18,7 +18,7 @@ I'm a senior software engineer at **Astronomer**, where I work in the open sourc
 | Project | What it does | Links |
 | --- | --- | --- |
 | [Faucet Stream] | A Rust CLI and library for moving data between APIs, files, and databases, with replication and data quality checks built in. It reached 1.02M rows/sec on a reproducible 1M-row CSV-to-JSONL move. | [Website] · [Docs] · [Benchmark] |
-| [Hangar] | Schedule recurring AI work locally on macOS or Linux, and review drafts before they’re sent. | [Hangar website] · [Releases] |
+| [Hangar] | Schedule recurring AI work locally on macOS or Linux, and review drafts before they’re sent. | [Website][Hangar website] · [Releases] |
 
 [Portfolio] · [Résumé] · [Credentials] · [LinkedIn] · [Open-source contributions]
 

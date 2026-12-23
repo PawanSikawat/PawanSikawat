@@ -1,10 +1,9 @@
-# Hi there! 👋
+# Hi there!
 
-My name is **Pawan Sikawat**, and I’m from India 🇮🇳.
+My name is Pawan Sikawat, and I'm from India 🇮🇳.
 
-I created and maintain <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/faucet-wordmark-dark.png"><img align="middle" src="./assets/faucet-wordmark.png" width="114" height="20" alt="Faucet Stream"></picture> 🚰, and I built <a href="https://github.com/PawanSikawat/hangar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hangar-wordmark-dark.png"><img align="middle" src="./assets/hangar-wordmark.png" width="78" height="20" alt="Hangar"></picture></a>.
+I created and maintain faucet-stream and I built Hangar. I'm a senior software engineer at Astronomer, where I work in the open source team contributing to Apache Airflow.
 
-I’m a **Senior Software Engineer** at **Astronomer**, where I contribute to <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/airflow-wordmark-dark.png"><img align="middle" src="./assets/airflow-wordmark.png" width="121" height="20" alt="Apache Airflow"></picture> 🌀.\
 [My Airflow contributions]
 
 ### Projects I build
@@ -16,8 +15,8 @@ I’m a **Senior Software Engineer** at **Astronomer**, where I contribute to <p
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **[Faucet Stream]** | A Rust CLI and library for moving data between APIs, files, and databases, with replication and data quality checks built in. It reached **1.02M rows/sec** on a reproducible **1M-row CSV-to-JSONL move**. | [Website] · [Docs] · [Benchmark] |
-| **[Hangar]** | Schedule recurring AI work locally on macOS or Linux, and review drafts before they’re sent. | [Hangar website] · [Releases] |
+| [Faucet Stream] | A Rust CLI and library for moving data between APIs, files, and databases, with replication and data quality checks built in. It reached 1.02M rows/sec on a reproducible 1M-row CSV-to-JSONL move. | [Website] · [Docs] · [Benchmark] |
+| [Hangar] | Schedule recurring AI work locally on macOS or Linux, and review drafts before they’re sent. | [Hangar website] · [Releases] |
 
 [Portfolio] · [Résumé] · [Credentials] · [LinkedIn] · [Open-source contributions]
 

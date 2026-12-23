@@ -2,7 +2,9 @@
 
 My name is Pawan Sikawat, and I'm from India 🇮🇳.
 
-I created and maintain faucet-stream and I built Hangar. I'm a senior software engineer at Astronomer, where I work in the open source team contributing to Apache Airflow.
+I created and maintain **faucet-stream** and I built **Hangar**.
+
+I'm a senior software engineer at **Astronomer**, where I work in the open source team contributing to **Apache Airflow**.
 
 [My Airflow contributions]
 

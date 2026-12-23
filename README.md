@@ -2,12 +2,17 @@
 
 My name is **Pawan Sikawat**, and I’m from India 🇮🇳.
 
-I created and maintain **Faucet Stream** 🚰, and I built [**Hangar** <img src="./assets/hangar-mark.png" width="16" height="16" alt="">][Hangar].
+I created and maintain <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/faucet-wordmark-dark.png"><img align="middle" src="./assets/faucet-wordmark.png" width="114" height="20" alt="Faucet Stream"></picture> 🚰, and I built <a href="https://github.com/PawanSikawat/hangar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hangar-wordmark-dark.png"><img align="middle" src="./assets/hangar-wordmark.png" width="78" height="20" alt="Hangar"></picture></a>.
 
-I’m a software engineer at **Astronomer**, where I contribute to **Apache Airflow** 🌀.\
+I’m a **Senior Software Engineer** at **Astronomer**, where I contribute to <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/airflow-wordmark-dark.png"><img align="middle" src="./assets/airflow-wordmark.png" width="121" height="20" alt="Apache Airflow"></picture> 🌀.\
 [My Airflow contributions]
 
 ### Projects I build
+
+<p align="center">
+  <a href="https://faucet-hq.github.io/"><img width="48%" src="./assets/faucet-preview.webp" alt="Faucet Stream’s pipeline lineage console"></a>
+  <a href="https://pawansikawat.github.io/hangar/"><img width="48%" src="./assets/hangar-preview.webp" alt="Hangar’s automation review screen"></a>
+</p>
 
 | Project | What it does | Links |
 | --- | --- | --- |
